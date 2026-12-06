@@ -1,0 +1,2 @@
+The training set contains 3,146 labeled records (65.1% positive). The test set contains 1,030 records.
+The final regularized logistic regression model uses age and age bands, gender, zone, temperature, precipitation, and seasonality. Model comparison included a demographic logistic baseline and CatBoost. The model excludes record IDs and exact locations.
