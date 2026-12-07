@@ -74,3 +74,5 @@ Companion file: [`Climate Risk and Health Prediction - Predictions.csv`](Climate
 
 <https://zindi.world/competitions/climate-risk-health-prediction-challenge>
 
+#authors
+victor ola and saintnoble
