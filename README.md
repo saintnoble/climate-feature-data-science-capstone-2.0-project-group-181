@@ -2,6 +2,21 @@
 
 # Climate Risk and Health Prediction
 
+## Project objective
+Use demographic and weather data to predict whether a recorded death
+falls into a climate-sensitive category.
+
+
+## Project plan
+1. Load and inspect the training and test datasets.
+2. Prepare features from age, date, temperature, and rainfall.
+3. Train and compare models by holding out entire locations.
+4. Evaluate the models using F1 and ROC-AUC.
+5. Export predictions for the test records.
+
+ 
+# Climate Risk and Health Prediction
+
 Classify recorded deaths by climate sensitivity using demographic, calendar, and weather information.
 
 # Data and model
