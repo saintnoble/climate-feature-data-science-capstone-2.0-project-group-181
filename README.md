@@ -23,9 +23,9 @@ not (`0`), evaluate it honestly, and translate findings into recommendations.
 We added the csv files to .gitignore
 | File | Purpose |
 |---|---|
-| `data/Train.csv` | Labelled data (3,146 records after de-duplication) — used to train and evaluate models |
-| `data/Test.csv`  | Unlabelled hold-out set — final predictions written to `outputs/submission.csv` |
-| `data/data_dictionary.csv` | Column descriptions |
+| `Train.csv` | Labelled data (3,146 records after de-duplication) — used to train and evaluate models |
+| `Test.csv`  | Unlabelled hold-out set — final predictions written to `outputs/submission.csv` |
+| `data_dictionary.csv` | Column descriptions |
 
 **Target:** `is_climate_sensitive` — binary (1 = climate-sensitive, 0 = not).
 **Class balance:** 65.1% positive (2,047) / 34.9% negative (1,099).
