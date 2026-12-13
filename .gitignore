@@ -17,6 +17,6 @@ Thumbs.db
 .idea/
 
 # Data and generated outputs — not committed
-data/*.csv
+.csv
 !data/README.md
 outputs/*.csv
