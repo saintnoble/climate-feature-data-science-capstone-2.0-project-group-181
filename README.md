@@ -20,7 +20,7 @@ not (`0`), evaluate it honestly, and translate findings into recommendations.
 ---
 
 ## Dataset
-
+We added the csv files to .gitignore
 | File | Purpose |
 |---|---|
 | `data/Train.csv` | Labelled data (3,146 records after de-duplication) — used to train and evaluate models |
