@@ -1,22 +1,19 @@
-# Python
-__pycache__/
-*.py[cod]
+Train.csv
+Test.csv
+*.csv
+data_dictionary.csv
+downloaded_climate_features_data_dictionary.csv
 
-# Virtual environment
-venv/
+# Environments
 .venv/
-env/
+venv/
+__pycache__/
+*.pyc
 
-# Jupyter
+# Notebook artefacts
 .ipynb_checkpoints/
+*.ipynb_checkpoints
 
-# OS / editor noise
+# OS
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
-
-# Data and generated outputs — not committed
-*.csv
-!data/README.md
-outputs/*.csv
