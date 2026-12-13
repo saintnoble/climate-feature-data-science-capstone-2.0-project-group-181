@@ -175,5 +175,5 @@ Three honest conclusions follow:
    to explain. A sensible strategy: use the tree for scoring, and LogReg
    coefficients when communicating *why*.
 
-Authors
+Authors:
 saintnoble (Joshua Prosper) and elonmoreh (Ola Victor)
